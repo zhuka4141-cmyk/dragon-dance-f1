@@ -127,6 +127,14 @@ window.DragonI18n.register('zh-Hans', {
     updatesLoading: '正在载入最新动态...',
     viewAllUpdates: '查看全部动态 ↗',
     visibilityIndex: '01 / 曝光',
+    sponsorsWallLabel: '赞助商 / 2026',
+    sponsorsWallCopy: '十二家来自香港及各地的赞助机构，支持我们的工程设计、制造与赛季征途。',
+    sponsorTierGold: '金级赞助',
+    sponsorTierSilver: '银级赞助',
+    sponsorTierBronze: '铜级赞助',
+    homeSponsorsLabel: '支持伙伴 / 2026',
+    homeSponsorsTitle: '金级赞助',
+    viewAllSponsors: '查看全部 12 家赞助商 →',
   },
   html: {
     crewTitle: '认识<br>队员',
@@ -144,6 +152,7 @@ window.DragonI18n.register('zh-Hans', {
     rolesTitle: '一队伙伴。<br>多种<br>专长。',
     sponsorTitle: '与我们<br>同行。',
     updatesTitle: '持续<br>前进。',
+    sponsorsWallTitle: '感谢各位<br>赞助伙伴。',
   },
   ui: {
     contactLabel: '联系我们',

@@ -127,6 +127,14 @@ window.DragonI18n.register('zh-Hant', {
     updatesLoading: '正在載入最新動態...',
     viewAllUpdates: '查看全部動態 ↗',
     visibilityIndex: '01 / 曝光',
+    sponsorsWallLabel: '贊助商 / 2026',
+    sponsorsWallCopy: '十二間來自香港及各地的贊助機構，支持我們的工程設計、製造與賽季征途。',
+    sponsorTierGold: '金級贊助',
+    sponsorTierSilver: '銀級贊助',
+    sponsorTierBronze: '銅級贊助',
+    homeSponsorsLabel: '支持夥伴 / 2026',
+    homeSponsorsTitle: '金級贊助',
+    viewAllSponsors: '查看全部 12 間贊助商 →',
   },
   html: {
     crewTitle: '認識<br>隊員',
@@ -144,6 +152,7 @@ window.DragonI18n.register('zh-Hant', {
     rolesTitle: '一隊夥伴。<br>多種<br>專長。',
     sponsorTitle: '與我們<br>同行。',
     updatesTitle: '持續<br>前進。',
+    sponsorsWallTitle: '感謝各位<br>贊助夥伴。',
   },
   ui: {
     contactLabel: '聯絡我們',

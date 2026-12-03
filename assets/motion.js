@@ -4,7 +4,7 @@
   const selector = [
     '.fact-row', '.role-list', '.role-item', '.spec', '.heritage-timeline li', '.heritage-detail',
     '.heritage-craft', '.heritage-bridge', '.heritage-art figcaption', '.heritage-sources',
-    '.racing-context', '.latest-updates', '.race-deadlines', '.about', 'footer', '.contact-item',
+    '.racing-context', '.latest-updates', '.race-deadlines', '.home-sponsors', '.about', 'footer', '.contact-item',
     '.update-entry', '.rule'
   ].join(',');
   const targets = Array.from(document.querySelectorAll(selector));
@@ -163,7 +163,7 @@
   });
 
   /* Card tilt with a moving highlight */
-  const tiltSel = '.member-card, .partner-item, .deadline-card, .update-preview-card';
+  const tiltSel = '.member-card, .partner-item, .sponsor-card, .deadline-card, .update-preview-card';
   document.addEventListener('pointermove', e => {
     const card = e.target.closest?.(tiltSel);
     if (!card) return;

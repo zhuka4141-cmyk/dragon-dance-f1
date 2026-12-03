@@ -19,10 +19,10 @@ body { letter-spacing: -.003em; }
 /* ---- Type: size-specific tracking and leading ---- */
 h1 { font-weight: 600; letter-spacing: -.045em; line-height: .94; }
 h1 i { color: var(--amber); background: none; -webkit-text-fill-color: currentColor; font-style: normal; }
-.title-page h2, .about h2, .machine-copy h2, .feature-copy h2, .updates-preview-header h2,
+.title-page h2, .about h2, .machine-copy h2, .feature-copy h2, .sponsors-roster-header h2, .updates-preview-header h2,
 .race-deadlines-header h2, .updates-hero h1 { font-weight: 600; letter-spacing: -.04em; line-height: 1; }
 .racing-context h2, footer strong, .contact-dialog h2, .proposal-cta strong, .deadline-copy strong,
-.update-preview-heading, .update-entry h2 { font-weight: 600; letter-spacing: -.03em; }
+.home-sponsors-header h2, .update-preview-heading, .update-entry h2 { font-weight: 600; letter-spacing: -.03em; }
 .hero-kicker, .eyebrow, .title-page-index, .section-label, .fact b, .footer-label, .modal-kicker,
 .racing-context-label, .proposal-cta-label, .update-preview-date, .update-date {
   letter-spacing: .12em; font-weight: 500;
@@ -231,11 +231,11 @@ a.contact-item:hover { border-color: var(--amber); }
 
 /* magnetic buttons and tilt cards */
 .heritage-button, .proposal-link, .updates-preview-link, .proposal-contact { transition: transform .35s var(--ease-out), background-color .25s, color .25s; }
-.member-card, .partner-item, .deadline-card, .update-preview-card {
+.member-card, .partner-item, .sponsor-card, .deadline-card, .update-preview-card {
   transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
   transition: transform .5s var(--ease-out), border-color .3s; position: relative;
 }
-.member-card.is-tilting, .partner-item.is-tilting, .deadline-card.is-tilting, .update-preview-card.is-tilting { transition: transform .08s linear, border-color .3s; }
+.member-card.is-tilting, .partner-item.is-tilting, .sponsor-card.is-tilting, .deadline-card.is-tilting, .update-preview-card.is-tilting { transition: transform .08s linear, border-color .3s; }
 .member-card:hover, .update-preview-card:hover, .deadline-card:hover { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
 .is-tilting::before {
   content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 2;
@@ -277,7 +277,7 @@ a.contact-item:hover { border-color: var(--amber); }
   .procession path { stroke-dashoffset: 0; animation: none; }
   .procession circle { opacity: 1; fill: var(--amber); animation: none; }
   .stats::before { transform: scaleX(1); transition: none; }
-  .dragon-stage, .member-card, .partner-item, .deadline-card, .update-preview-card { transition: none; transform: none; }
+  .dragon-stage, .member-card, .partner-item, .sponsor-card, .sponsor-logo-stage img, .sponsor-ext, .deadline-card, .update-preview-card { transition: none; transform: none; }
   .dragon-stage::before, .dragon-stage::after, .ticker-track i { animation: none; }
 }
 

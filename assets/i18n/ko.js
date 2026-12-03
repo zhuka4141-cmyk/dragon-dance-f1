@@ -127,6 +127,14 @@ window.DragonI18n.register('ko', {
     updatesLoading: '최신 소식을 불러오는 중...',
     viewAllUpdates: '전체 소식 보기 ↗',
     visibilityIndex: '01 / 노출',
+    sponsorsWallLabel: '스폰서 / 2026',
+    sponsorsWallCopy: '홍콩과 세계 각지의 12개 스폰서가 우리의 설계, 제작, 레이스 도전을 함께합니다.',
+    sponsorTierGold: '골드 스폰서',
+    sponsorTierSilver: '실버 스폰서',
+    sponsorTierBronze: '브론즈 스폰서',
+    homeSponsorsLabel: '후원 / 2026',
+    homeSponsorsTitle: '골드 스폰서',
+    viewAllSponsors: '전체 12개 스폰서 보기 →',
   },
   html: {
     crewTitle: '크루를<br>만나다',
@@ -144,6 +152,7 @@ window.DragonI18n.register('ko', {
     rolesTitle: '하나의 크루.<br>다양한<br>전문성.',
     sponsorTitle: '함께<br>달립니다.',
     updatesTitle: '계속<br>나아갑니다.',
+    sponsorsWallTitle: '스폰서와<br>함께 달립니다.',
   },
   ui: {
     contactLabel: '문의',

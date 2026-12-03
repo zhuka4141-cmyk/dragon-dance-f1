@@ -26,6 +26,7 @@
     html[lang="zh-Hant"] .title-page h2[data-i18n-html],
     html[lang="zh-Hant"] .machine-copy h2[data-i18n-html],
     html[lang="zh-Hant"] .feature-copy h2[data-i18n-html],
+    html[lang="zh-Hant"] .sponsors-roster-header h2[data-i18n-html],
     html[lang="zh-Hant"] .race-deadlines h2[data-i18n-html],
     html[lang="zh-Hant"] .racing-context h2[data-i18n-html],
     html[lang="zh-Hant"] .contact-dialog h2[data-i18n-html],
@@ -181,6 +182,52 @@
     .partner-item span { display:block; margin-bottom:30px; color:var(--red); font-size:10px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; }
     .partner-item strong { display:block; margin-bottom:8px; font-size:16px; letter-spacing:.01em; color:var(--text); }
     .partner-item p { margin:0; color:var(--text-2); font-size:13px; line-height:1.55; }
+    /* Sponsors roster on Partners page & compact Gold strip on Home */
+    .sponsors-roster { grid-column:1 / -1; display:grid; gap:clamp(28px,3.6vw,44px); padding-bottom:clamp(48px,6vw,84px); border-bottom:1px solid var(--hairline); }
+    .sponsors-roster-header, .home-sponsors-header { display:flex; align-items:end; justify-content:space-between; gap:24px 36px; flex-wrap:wrap; }
+    .sponsors-roster-header h2 { margin:14px 0 0; font-weight:700; font-size:clamp(42px,5.6vw,84px); line-height:1.0; letter-spacing:-0.03em; color:var(--text); }
+    .sponsors-roster-note { max-width:360px; margin:0; color:var(--text-2); font-size:15px; line-height:1.65; }
+    .sponsor-tier { display:grid; gap:16px; }
+    .sponsor-tier-head { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:12px; border-bottom:1px solid var(--hairline); }
+    .sponsor-tier-label { margin:0; display:inline-flex; align-items:center; gap:10px; font-size:11px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; }
+    .sponsor-tier-label::before { content:""; width:7px; height:7px; border-radius:50%; background:currentColor; flex:none; }
+    .sponsor-tier-gold .sponsor-tier-label { color:#e4b27a; }
+    .sponsor-tier-silver .sponsor-tier-label { color:#cfd6e2; }
+    .sponsor-tier-bronze .sponsor-tier-label { color:#c98a5b; }
+    .sponsor-tier-count { font-size:11px; font-weight:500; letter-spacing:.14em; color:var(--text-3); font-variant-numeric:tabular-nums; }
+    .sponsor-grid, .home-sponsors-strip { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+    .sponsor-card { min-width:0; border:1px solid var(--hairline); border-radius:var(--radius); background:var(--surface); transition:transform .3s,border-color .3s; }
+    .sponsor-card-link { display:flex; flex-direction:column; gap:14px; height:100%; padding:16px; border-radius:inherit; color:inherit; text-decoration:none; }
+    .sponsor-card-link:focus-visible { outline:2px solid var(--amber); outline-offset:2px; }
+    .sponsor-card[data-tier="gold"] { border-color:rgba(228,178,122,.28); }
+    .sponsor-card[data-tier="gold"] .sponsor-card-link { padding:18px; }
+    .sponsor-card[data-tier="silver"] { border-color:rgba(207,214,226,.18); }
+    .sponsor-card[data-tier="bronze"] { border-color:rgba(201,138,91,.18); }
+    .sponsor-card[data-tier="bronze"] .sponsor-card-link { padding:14px; }
+    .sponsor-card:hover { border-color:var(--hairline-2); }
+    .sponsor-card[data-tier="gold"]:hover { border-color:rgba(228,178,122,.6); }
+    .sponsor-card[data-tier="silver"]:hover { border-color:rgba(207,214,226,.42); }
+    .sponsor-card[data-tier="bronze"]:hover { border-color:rgba(201,138,91,.42); }
+    .sponsor-logo-stage { width:100%; flex:none; display:flex; align-items:center; justify-content:center; padding:16px 20px; border-radius:var(--radius-sm); overflow:hidden; background:rgba(255,255,255,.03); }
+    .sponsor-card[data-tier="gold"] .sponsor-logo-stage { height:128px; }
+    .sponsor-card[data-tier="silver"] .sponsor-logo-stage { height:108px; }
+    .sponsor-card[data-tier="bronze"] .sponsor-logo-stage { height:92px; }
+    .sponsor-card-compact[data-tier="gold"] .sponsor-logo-stage { height:102px; }
+    .sponsor-logo-stage img { display:block; max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; transition:transform .35s cubic-bezier(.22,.8,.24,1); }
+    .sponsor-card-link:hover .sponsor-logo-stage img { transform:scale(1.03); }
+    .sponsor-card-meta { display:flex; align-items:baseline; justify-content:space-between; gap:8px; margin-top:auto; }
+    .sponsor-name { display:block; font-size:13px; font-weight:500; line-height:1.4; color:var(--text); overflow-wrap:break-word; }
+    .sponsor-ext { flex:none; font-size:12px; color:var(--text-3); opacity:.55; transition:color .2s,opacity .2s,transform .2s; }
+    .sponsor-card-link:hover .sponsor-ext, .sponsor-card-link:focus-visible .sponsor-ext { color:var(--amber); opacity:1; transform:translate(2px,-2px); }
+    .sponsor-card[data-tier="gold"] .sponsor-name { font-size:14px; font-weight:600; }
+    .sponsor-card[data-tier="bronze"] .sponsor-name { font-size:12.5px; color:var(--text-2); }
+    .home-sponsors { padding:clamp(56px,7vw,92px) 5vw; border-top:1px solid var(--hairline); background:var(--bg); color:var(--text); }
+    .home-sponsors-header { margin-bottom:28px; }
+    .home-sponsors-header h2 { margin:10px 0 0; font-weight:600; font-size:clamp(30px,4vw,52px); line-height:1.02; letter-spacing:-0.03em; color:var(--text); }
+    .home-sponsors-cta { cursor:pointer; font-family:inherit; }
+    @media (max-width:960px) {
+      .sponsor-grid, .home-sponsors-strip { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    }
     .proposal-cta { margin-top:34px; padding:26px; border:1px solid var(--hairline-2); border-radius:var(--radius); background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,0)); }
     .proposal-cta-label { display:block; margin-bottom:8px; color:var(--red); font-size:10px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; }
     .proposal-cta strong { display:block; max-width:360px; font-weight:700; font-size:clamp(22px,2.4vw,34px); line-height:1.08; letter-spacing:-0.02em; color:var(--text); }
@@ -329,6 +376,16 @@
       .role-item { grid-template-columns:34px minmax(0,1fr); gap:12px; }
       .partner-grid { grid-template-columns:1fr; }
       .partner-item { min-height:132px; }
+      .sponsors-roster { padding-bottom:44px; }
+      .sponsor-card-link, .sponsor-card[data-tier="gold"] .sponsor-card-link, .sponsor-card[data-tier="bronze"] .sponsor-card-link { padding:12px; gap:10px; }
+      .sponsor-card[data-tier="gold"] .sponsor-logo-stage { height:96px; padding:12px 14px; }
+      .sponsor-card[data-tier="silver"] .sponsor-logo-stage { height:84px; padding:10px 12px; }
+      .sponsor-card[data-tier="bronze"] .sponsor-logo-stage { height:74px; padding:8px 10px; }
+      .sponsor-card-compact[data-tier="gold"] .sponsor-logo-stage { height:84px; }
+      .sponsor-name, .sponsor-card[data-tier="gold"] .sponsor-name { font-size:12px; }
+      .sponsor-card[data-tier="bronze"] .sponsor-name { font-size:11.5px; }
+      .home-sponsors { padding:56px 7vw; }
+      .home-sponsors-header { align-items:start; flex-direction:column; gap:18px; }
       footer { padding:40px 7vw 28px; grid-template-columns:1fr; }
       .footer-contact { align-self:auto; }
       .contact-list { grid-template-columns:1fr; gap:14px; }

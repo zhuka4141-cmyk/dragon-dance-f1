@@ -127,6 +127,14 @@ window.DragonI18n.register('fr', {
     updatesLoading: 'Chargement des dernières actualités...',
     viewAllUpdates: 'Voir toutes les actualités ↗',
     visibilityIndex: '01 / Visibilité',
+    sponsorsWallLabel: 'Sponsors / 2026',
+    sponsorsWallCopy: 'Douze sponsors à Hong Kong et au-delà soutiennent notre ingénierie, notre fabrication et notre saison.',
+    sponsorTierGold: 'Sponsors Or',
+    sponsorTierSilver: 'Sponsors Argent',
+    sponsorTierBronze: 'Sponsors Bronze',
+    homeSponsorsLabel: 'Soutenus par / 2026',
+    homeSponsorsTitle: 'Sponsors Or',
+    viewAllSponsors: 'Voir les 12 sponsors →',
   },
   html: {
     crewTitle: 'Rencontrer<br>l’équipe',
@@ -144,6 +152,7 @@ window.DragonI18n.register('fr', {
     rolesTitle: 'Une équipe.<br>Plusieurs<br>talents.',
     sponsorTitle: 'Avancer<br>avec nous.',
     updatesTitle: 'Toujours<br>en mouvement.',
+    sponsorsWallTitle: 'Soutenus par<br>nos sponsors.',
   },
   ui: {
     contactLabel: 'Contact',

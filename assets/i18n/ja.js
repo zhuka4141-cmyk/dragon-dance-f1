@@ -127,6 +127,14 @@ window.DragonI18n.register('ja', {
     updatesLoading: '最新情報を読み込み中...',
     viewAllUpdates: 'すべての更新を見る ↗',
     visibilityIndex: '01 / 露出',
+    sponsorsWallLabel: 'スポンサー / 2026',
+    sponsorsWallCopy: '香港内外の12のスポンサーが、私たちの設計・製作・レースへの挑戦を支えています。',
+    sponsorTierGold: 'ゴールドスポンサー',
+    sponsorTierSilver: 'シルバースポンサー',
+    sponsorTierBronze: 'ブロンズスポンサー',
+    homeSponsorsLabel: 'サポート / 2026',
+    homeSponsorsTitle: 'ゴールドスポンサー',
+    viewAllSponsors: '全12スポンサーを見る →',
   },
   html: {
     crewTitle: 'クルーを<br>紹介',
@@ -144,6 +152,7 @@ window.DragonI18n.register('ja', {
     rolesTitle: 'ひとつのクルー。<br>多くの<br>技能。',
     sponsorTitle: 'ともに<br>走る。',
     updatesTitle: '前へ<br>進む。',
+    sponsorsWallTitle: 'スポンサーに<br>支えられて。',
   },
   ui: {
     contactLabel: 'お問い合わせ',
